@@ -1,6 +1,14 @@
 {
-  "lastScan": "2026-09-21T18:17:18.690Z",
+  "lastScan": "2026-12-21T23:29:06.036Z",
   "adopters": [
+    {
+      "repo": "ackness/covel",
+      "channels": [
+        "adopter-display"
+      ],
+      "missedRuns": 0,
+      "firstSeen": "2026-12-21T23:29:06.036Z"
+    },
     {
       "repo": "affromero/flight-finder",
       "stars": 156,
@@ -29,6 +37,14 @@
         "symbol"
       ],
       "missedRuns": 0
+    },
+    {
+      "repo": "alpic-ai/skybridge",
+      "channels": [
+        "adopter-display"
+      ],
+      "missedRuns": 0,
+      "firstSeen": "2026-12-21T23:29:06.036Z"
     },
     {
       "repo": "alpoxdev/openbot",
@@ -123,6 +139,22 @@
         "symbol"
       ],
       "missedRuns": 0
+    },
+    {
+      "repo": "Checkmk/checkmk",
+      "channels": [
+        "adopter-display"
+      ],
+      "missedRuns": 0,
+      "firstSeen": "2026-12-21T23:29:06.036Z"
+    },
+    {
+      "repo": "CherryHQ/cherry-studio",
+      "channels": [
+        "adopter-display"
+      ],
+      "missedRuns": 0,
+      "firstSeen": "2026-12-21T23:29:06.036Z"
     },
     {
       "repo": "cjcrist/notebooklm-lite",
@@ -229,6 +261,14 @@
       "missedRuns": 0
     },
     {
+      "repo": "Innei/haklex",
+      "channels": [
+        "adopter-display"
+      ],
+      "missedRuns": 0,
+      "firstSeen": "2026-12-21T23:29:06.036Z"
+    },
+    {
       "repo": "jerelvelarde/angular-research-copilot",
       "stars": 0,
       "isFork": false,
@@ -285,6 +325,22 @@
       "missedRuns": 0
     },
     {
+      "repo": "langgenius/dify",
+      "channels": [
+        "adopter-display"
+      ],
+      "missedRuns": 0,
+      "firstSeen": "2026-12-21T23:29:06.036Z"
+    },
+    {
+      "repo": "leepokai/Codync",
+      "channels": [
+        "adopter-display"
+      ],
+      "missedRuns": 0,
+      "firstSeen": "2026-12-21T23:29:06.036Z"
+    },
+    {
       "repo": "liveloveapp/hashbrown",
       "stars": 723,
       "isFork": false,
@@ -333,6 +389,14 @@
       "firstSeen": "2026-09-21T00:00:00.000Z"
     },
     {
+      "repo": "MoonshotAI/kimi-code",
+      "channels": [
+        "adopter-display"
+      ],
+      "missedRuns": 0,
+      "firstSeen": "2026-12-21T23:29:06.036Z"
+    },
+    {
       "repo": "Near-One/nomadic-ironclaw",
       "stars": 1,
       "isFork": false,
@@ -369,6 +433,22 @@
       "missedRuns": 0
     },
     {
+      "repo": "orka-agents/orka",
+      "channels": [
+        "adopter-display"
+      ],
+      "missedRuns": 0,
+      "firstSeen": "2026-12-21T23:29:06.036Z"
+    },
+    {
+      "repo": "pixtuoid/pixtuoid",
+      "channels": [
+        "adopter-display"
+      ],
+      "missedRuns": 0,
+      "firstSeen": "2026-12-21T23:29:06.036Z"
+    },
+    {
       "repo": "ranst91/remote-skills",
       "stars": 12,
       "isFork": false,
@@ -387,6 +467,22 @@
       ],
       "missedRuns": 0,
       "firstSeen": "2026-09-21T00:00:00.000Z"
+    },
+    {
+      "repo": "robertziel/busyyaks",
+      "channels": [
+        "adopter-display"
+      ],
+      "missedRuns": 0,
+      "firstSeen": "2026-12-21T23:29:06.036Z"
+    },
+    {
+      "repo": "rongxinzy/RongxinAI",
+      "channels": [
+        "adopter-display"
+      ],
+      "missedRuns": 0,
+      "firstSeen": "2026-12-21T23:29:06.036Z"
     },
     {
       "repo": "rophy/opencode-rc",
@@ -473,6 +569,14 @@
       "missedRuns": 0
     },
     {
+      "repo": "supabitapp/supaterm-legacy",
+      "channels": [
+        "adopter-display"
+      ],
+      "missedRuns": 0,
+      "firstSeen": "2026-12-21T23:29:06.036Z"
+    },
+    {
       "repo": "tanaabased/openclaw-agent-system",
       "stars": 1,
       "isFork": false,
@@ -553,7 +657,7 @@
       "channels": [
         "container"
       ],
-      "missedRuns": 0
+      "missedRuns": 1
     },
     {
       "repo": "usetheokit/theokit-sdk",
@@ -562,7 +666,15 @@
       "channels": [
         "package"
       ],
-      "missedRuns": 0
+      "missedRuns": 1
+    },
+    {
+      "repo": "voxslopuli/opilot",
+      "channels": [
+        "adopter-display"
+      ],
+      "missedRuns": 0,
+      "firstSeen": "2026-12-21T23:29:06.036Z"
     },
     {
       "repo": "ysansan98/ant-chat",
